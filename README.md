@@ -1,29 +1,3 @@
-# Descrición
+# Cambios realizados
 
-Emprega este arquivo para describir os cambios do teu proxecto.
-
-Utiliza o formato en markdown coas marcas básicas que aparcen no seguinte exemplo:
-
-# Título principal
-## Subtítulo
-
-Texto normal con **negriña** e *cursiva*.
-
-- Lista 1
-- Lista 2
-
-[Ligazón](https://exemplo.com)
-
-
-```csharp
-using UnityEngine;
-
-public class OlaMundo : MonoBehaviour
-{
-    void Start()
-    {
-        Debug.Log("Ola, mundo desde C#!");
-    }
-}
-
-```
+Se han cambiado los valores utilizados por el script "Maze"("depth", "width" y "scale")para generar un laberinto de menor tamaño.

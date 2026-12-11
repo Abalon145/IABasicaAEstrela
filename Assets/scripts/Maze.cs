@@ -15,8 +15,10 @@ public class Maze : MonoBehaviour
                                             new MapLocation(0,-1) };
 
     // Dimensións do mapa en número de celas
-    public int width = 30; // lonxitude en X (número de columnas)
-    public int depth = 30; // lonxitude en Z (número de filas)
+    //public int width = 30; // lonxitude en X (número de columnas)
+    public int width = 30;
+    //public int depth = 30; // lonxitude en Z (número de filas)
+    public int depth = 30;
     
     // Mapa de bytes: 1 = parede, 0 = corredor
     // Accédese como map[x, z]
