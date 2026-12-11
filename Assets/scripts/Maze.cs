@@ -16,16 +16,17 @@ public class Maze : MonoBehaviour
 
     // Dimensións do mapa en número de celas
     //public int width = 30; // lonxitude en X (número de columnas)
-    public int width = 30;
+    public int width = 15;
     //public int depth = 30; // lonxitude en Z (número de filas)
-    public int depth = 30;
+    public int depth = 20;
     
     // Mapa de bytes: 1 = parede, 0 = corredor
     // Accédese como map[x, z]
     public byte[,] map;
 
     // Tamaño en unidades Unity dunha cela ao crear o cubo parede
-    public int scale = 6;
+    //public int scale = 6;
+    public int scale = 10;
 
     // Método Unity que se executa ao iniciar: prepara o mapa, xenera e debuxa o labirinto
     void Start()
